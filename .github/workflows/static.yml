@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top YouTubers 2025</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #ff0000, #202020);
+      color: #fff;
+    }
+    header {
+      background: #111;
+      padding: 20px;
+      text-align: center;
+      font-size: 2em;
+      font-weight: bold;
+      color: #ff4444;
+    }
+    section {
+      padding: 30px;
+      margin: 20px;
+      background: rgba(0,0,0,0.6);
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    }
+    h2 {
+      color: #ff6666;
+      border-bottom: 2px solid #ff4444;
+      padding-bottom: 5px;
+    }
+    .youtuber-card {
+      display: inline-block;
+      width: 280px;
+      background: #222;
+      margin: 15px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.4);
+      transition: transform 0.2s ease;
+      vertical-align: top;
+    }
+    .youtuber-card:hover {
+      transform: scale(1.05);
+    }
+    .youtuber-info {
+      padding: 15px;
+      text-align: center;
+    }
+    .youtuber-info h3 {
+      margin: 10px 0;
+      color: #ff3333;
+    }
+    .youtuber-info a {
+      text-decoration: none;
+      color: #00ccff;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    🎥 Top 12 YouTubers (2025) 🌍
+  </header>
+
+  <section>
+    <h2>Most Popular YouTubers</h2>
+    <p>Here are some of the biggest creators in 2025 with their official YouTube links.</p>
+
+    <!-- Youtuber Cards -->
+    <div class="youtuber-card">
+      <div class="youtuber-info">
+        <h3>#1 MrBeast</h3>
+        <p>Crazy challenges & philanthropy.</p>
+        <a href="https://www.youtube.com/channel/UCX6OQ3DkcsbYNE6H8uQQuVA" target="_blank">Visit Channel</a>
+      </div>
+    </div>
+
+    <div class="youtuber-card">
+      <div class="youtuber-info">
+        <h3>#2 T-Series</h3>
+        <p>Indian music & Bollywood.</p>
+        <a href="https://www.youtube.com/channel/UCq-Fj5jknLsUf-MWSy4_brA" target="_blank">Visit Channel</a>
+      </div>
+    </div>
+
+    <div class="youtuber-card">
+      <div class="youtuber-info">
+        <h3>#3 Cocomelon</h3>
+        <p>Nursery rhymes & kids songs.</p>
+        <a href="https://www.youtube.com/c/Cocomelon" target="_blank">Visit Channel</a>
+      </div>
+    </div>
+
+    <div class="youtuber-card">
+      <div class="youtuber-info">
+        <h3>#4 SET India</h3>
+        <p>Indian TV & entertainment.</p>
+        <a href="https://www.youtube.com/c/setindia" target="_blank">Visit Channel</a>
+      </div>
+    </div>
+
+    <div class="youtuber-card">
+      <div class="youtuber-info">
+        <h3>#5 Vlad and Niki</h3>
+        <p>Family & kids adventures.</p>
+        <a href="https://www.youtube.com/c/VladandNiki" target="_blank">Visit Channel</a>
+      </div>
+    </div>
+
+    <div class="youtuber-card">
+      <div class="youtuber-info">
+        <h3>#6 Kids Diana Show</h3>
+        <p>Toys & fun for kids.</p>
+        <a href="https://www.youtube.com/c/KidsDianaShow" target="_blank">Visit Channel</a>
+      </div>
+    </div>
+
+    <div class="youtuber-card">
+      <div class="youtuber-info">
+        <h3>#7 Zee Music Company</h3>
+        <p>Bollywood music hits.</p>
+        <a href="https://www.youtube.com/c/zeemusiccompany" target="_blank">Visit Channel</a>
+      </div>
+    </div>
+
+    <div class="youtuber-card">
+      <div class="youtuber-info">
+        <h3>#8 WWE</h3>
+        <p>Wrestling & sports entertainment.</p>
+        <a href="https://www.youtube.com/c/WWE" target="_blank">Visit Channel</a>
+      </div>
+    </div>
+
+    <div class="youtuber-card">
+      <div class="youtuber-info">
+        <h3>#9 PewDiePie</h3>
+        <p>Gaming, memes & vlogs.</p>
+        <a href="https://www.youtube.com/user/PewDiePie" target="_blank">Visit Channel</a>
+      </div>
+    </div>
+
+    <div class="youtuber-card">
+      <div class="youtuber-info">
+        <h3>#10 Goldmines</h3>
+        <p>Movies & entertainment (India).</p>
+        <a href="https://www.youtube.com/c/GoldminesTelefilms" target="_blank">Visit Channel</a>
+      </div>
+    </div>
+
+    <div class="youtuber-card">
+      <div class="youtuber-info">
+        <h3>#11 Sony SAB</h3>
+        <p>Comedy & Indian TV shows.</p>
+        <a href="https://www.youtube.com/c/SonySAB" target="_blank">Visit Channel</a>
+      </div>
+    </div>
+
+    <div class="youtuber-card">
+      <div class="youtuber-info">
+        <h3>#12 ChuChu TV</h3>
+        <p>Nursery rhymes & kids songs.</p>
+        <a href="https://www.youtube.com/c/ChuChuTV" target="_blank">Visit Channel</a>
+      </div>
+    </div>
+
+  <footer style="text-align:center; padding:20px; background:#111; margin-top:20px;">
+    Made with ❤️ for YouTube Fans - 2025
+  </footer>
+</body>
+</html>
+     <h2>🎮 Most Popular Gaming YouTubers (2025)</h2>
+    <table>
+      <tr>
+        <th>Rank</th>
+        <th>Channel</th>
+        <th>Subscribers</th>
+        <th>Official Link</th>
+      </tr>
+      <tr><td>#1</td><td>Mikecrack</td><td>57.3M</td><td><a href="https://www.youtube.com/@Mikecrack" target="_blank">Visit</a></td></tr>
+      <tr><td>#2</td><td>Jess No Limit</td><td>54.3M</td><td><a href="https://www.youtube.com/@JessNoLimit" target="_blank">Visit</a></td></tr>
+      <tr><td>#3</td><td>JuegaGerman</td><td>54.2M</td><td><a href="https://www.youtube.com/user/JuegaGerman" target="_blank">Visit</a></td></tr>
+      <tr><td>#4</td><td>MrBeast Gaming</td><td>50M</td><td><a href="https://www.youtube.com/@MrBeastGaming" target="_blank">Visit</a></td></tr>
+      <tr><td>#5</td><td>Fernanfloo</td><td>49.4M</td><td><a href="https://www.youtube.com/user/Fernanfloo" target="_blank">Visit</a></td></tr>
+      <tr><td>#6</td><td>Techno Gamerz</td><td>47.9M</td><td><a href="https://www.youtube.com/@TechnoGamerzOfficial" target="_blank">Visit</a></td></tr>
+      <tr><td>#7</td><td>DaFuq!?Boom!</td><td>46.5M</td><td><a href="https://www.youtube.com/@DaFuqBoom" target="_blank">Visit</a></td></tr>
+      <tr><td>#8</td><td>Total Gaming</td><td>45M</td><td><a href="https://www.youtube.com/@TotalGaming093" target="_blank">Visit</a></td></tr>
+      <tr><td>#9</td><td>TheDonato</td><td>42.8M</td><td><a href="https://www.youtube.com/@TheDonato" target="_blank">Visit</a></td></tr>
+      <tr><td>#10</td><td>LankyBox</td><td>42.1M</td><td><a href="https://www.youtube.com/@LankyBox" target="_blank">Visit</a></td></tr>
+      <tr><td>#11</td><td>elrubiusOMG</td><td>40.7M</td><td><a href="https://www.youtube.com/user/elrubiusOMG" target="_blank">Visit</a></td></tr>
+      <tr><td>#12</td><td>Markiplier</td><td>37.8M</td><td><a href="https://www.youtube.com/user/markiplierGAME" target="_blank">Visit</a></td></tr>
+      <tr><td>#13</td><td>Pokémon Asia Official (Hindi)</td><td>35.9M</td><td><a href="https://youtube.com/@pokemonasiahindiofficial" target="_blank">Visit</a></td></tr>
+      <tr><td>#14</td><td>VEGETTA777</td><td>34.4M</td><td><a href="https://www.youtube.com/user/vegetta777" target="_blank">Visit</a></td></tr>
+      <tr><td>#15</td><td>Dream</td><td>33M</td><td><a href="https://www.youtube.com/@Dream" target="_blank">Visit</a></td></tr>
+      <tr><td>#16</td><td>BigSchool</td><td>32.8M</td><td><a href="https://www.youtube.com/@BigSchoolYT" target="_blank">Visit</a></td></tr>
+      <tr><td>#17</td><td>Alan Becker</td><td>31.6M</td><td><a href="https://www.youtube.com/@alanbecker" target="_blank">Visit</a></td></tr>
+      <tr><td>#18</td><td>jacksepticeye</td><td>31M</td><td><a href="https://www.youtube.com/user/jacksepticeye" target="_blank">Visit</a></td></tr>
+      <tr><td>#19</td><td>Soy Suco</td><td>30.6M</td><td><a href="https://youtube.com/@soysuco24" target="_blank">Visit</a></td></tr>
+      <tr><td>#20</td><td>invictor</td><td>30.2M</td><td><a href="https://youtube.com/@invictorgs3" target="_blank">Visit</a></td></tr>
+    </table>
+  </div>
+
+  <footer>
+    <p>📌 For more reference visit: 
+      <a href="https://vidiq.com" target="_blank">VidIQ</a> | 
+      <a href="https://www.viewstats.com" target="_blank">ViewStats</a> | 
+      <a href="https://www.youtube.com" target="_blank">YouTube</a>
+    </p>
+  </footer>
+</body>
+</html>
